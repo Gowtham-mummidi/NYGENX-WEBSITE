@@ -1,0 +1,6 @@
+# The site is a plain static HTML/CSS/JS site (no framework, no package manager)
+# that is stored in the repository as a zip archive. The build step extracts the
+# archive, and Netlify publishes the extracted folder as-is.
+[build]
+  command = "rm -rf NYGENX-main && unzip -oq 'NYGENX-main (1).zip'"
+  publish = "NYGENX-main"
